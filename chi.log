@@ -1,0 +1,16 @@
+-- FreeFem++ v4.14 (Mon Mar 18 14:46:45 CET 2024 - git v4.14-47-gf36d6d9d)
+   file : C:\Users\Owner\OneDrive - nagaokaut.ac.jp\Desktop\0.BaseCode\chi.edp
+ Load: lg_fem lg_mesh lg_mesh3 eigenvalue
+    1 : // Calculate the characteristic functions
+    2 :
+    3 : chi     = (0.5+phi The Identifier phi does not exist
+ 
+ Error line number 3, in file C:\Users\Owner\OneDrive - nagaokaut.ac.jp\Desktop\0.BaseCode\chi.edp, before  token phi
+ 
+  current line = 3
+Compile error :
+        line number :3, phi
+error Compile error :
+        line number :3, phi
+ code = 1 mpirank: 0
+ try getConsole C:\Users\Owner\OneDrive - nagaokaut.ac.jp\Desktop\0.BaseCode\chi.edp

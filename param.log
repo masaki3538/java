@@ -1,0 +1,24 @@
+   33 : real LagGvD;
+   34 : real LagGvUp;   LagGvUp         = 0.5;                                          // coefficient for modification
+of the Lagrange multiplier
+   35 : real LagGvDown; LagGvDown       = 0.5;                                          // coefficient for modification
+of the Lagrange multiplier
+   36 :
+   37 : // Level Set Function
+   38 : real L;                 L                       = 1.0;                                          // characteristic length
+   39 : real tau;               tau             = 1.0e-4;                                       // regularization paramter
+   40 : real CdF;               CdF             = 0.7;                                          // normalization paramter for sensitivity
+   41 : real dt;                dt                      = 0.5;                                          // initial time
+increment
+   42 : real dtMax;             dtMax           = 0.7;                                          // maximum dt
+   43 : real dtMin;             dtMin           = 0.5;                                          // minimum dt
+   44 : real dtUp;              dtUp            = 1.1;                                          // coefficient of increment (>1.0)
+   45 : real dtDown;    dtDown          = 0.8;                                          // coefficient of increment (<1.0)
+   46 :
+   47 :  sizestack + 1024 =1376  ( 352 )
+ 
+times: compile 0.056s, execution 0s,  mpirank:0
+ ######## We forget of deleting   9 Nb pointer,   0Bytes  ,  mpirank 0, memory leak =0
+ CodeAlloc : nb ptr  3997,  size :521240 mpirank: 0
+Ok: Normal End
+ try getConsole C:\Users\Owner\OneDrive - nagaokaut.ac.jp\Desktop\0.BaseCode\param.edp

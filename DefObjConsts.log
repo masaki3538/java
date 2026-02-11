@@ -1,0 +1,25 @@
+-- FreeFem++ v4.14 (Mon Mar 18 14:46:45 CET 2024 - git v4.14-47-gf36d6d9d)
+   file : C:\Users\Kambayashi\Desktop\R6_NTU総合フォルダ\1.研究\1.推進\1.上林研究室\1.学生指導用\1.学士\1.Cuoc\0.ProgramCodes\0.BaseCode\DefObjConsts.edp
+ Load: lg_fem lg_mesh lg_mesh3 eigenvalue
+    1 : // Define objective and constraint functions
+    2 :
+    3 : //-----------------------------------------------------------
+    4 : //  Define Objective function
+    5 : //-----------------------------------------------------------
+    6 : real obj;                                                                       //objective function
+    7 : real objPre;                                                            //Previous objective function
+    8 :
+    9 : //-----------------------------------------------------------
+   10 : //  Define Constraint function: volume
+   11 : //-----------------------------------------------------------
+   12 : real volFDD;            volFDD  = int2d(Sh) The Identifier Sh does not exist
+ 
+ Error line number 12, in file C:\Users\Kambayashi\Desktop\R6_NTU総合フォルダ\1.研究\1.推進\1.上林研究室\1.学生指導用\1.学士\1.Cuoc\0.ProgramCodes\0.BaseCode\DefObjConsts.edp, before  token )
+ 
+  current line = 12
+Compile error :
+        line number :12, )
+error Compile error :
+        line number :12, )
+ code = 1 mpirank: 0
+ try getConsole C:\Users\Kambayashi\Desktop\R6_NTU総合フォルダ\1.研究\1.推進\1.上林研究室\1.学生指導用\1.学士\1.Cuoc\0.ProgramCodes\0.BaseCode\DefObjConsts.edp
